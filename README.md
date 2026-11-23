@@ -37,7 +37,7 @@
 
 <a href="https://codepen.io/mohamed-saleh-the-sans" target="blank"><img align="left" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="https://codepen.io/mohamed-saleh-the-sans" height="30" width="40" /></a>
   
-<a href="https://twitter.com/OfficialMoSaleh" target="blank"><img align="left" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="elsaleh23" height="30" width="40" /></a>
+<a href="https://X.com/OfficialMoSaleh" target="blank"><img align="left" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="elsaleh23" height="30" width="40" /></a>
   
 <a href="https://www.linkedin.com/in/muhammadmahfouz/" target="blank"><img align="left" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/muhammadmahfouz/" height="30" width="40" /></a>
   
