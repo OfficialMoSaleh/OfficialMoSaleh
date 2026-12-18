@@ -10,6 +10,8 @@ Open to full-time roles (remote, hybrid or on-site) and freelance projects.
 - **Multy** ([demo](https://multy-erp.vercel.app)): business management and invoicing app with inventory, sequential invoices, PDF export and a bilingual RTL/LTR dashboard. *Next.js, TypeScript, MongoDB.*
 - **SATURN** ([demo](https://saturn-ecommerce.vercel.app)): e-commerce store with a seller panel, JWT auth, cart and server-side order calculations. *Next.js, React, MongoDB.*
 - **Grafica Store** ([demo](https://grafica-store.vercel.app)): store for custom-printed products with an admin dashboard, order management and public order tracking. *React, Redux Toolkit, Node.js, MongoDB.*
+- **L'Habilleur** ([demo](https://lhabilleur-store.vercel.app)): luxury furniture storefront with customer accounts, product quick-view and search, and an admin dashboard. *React, Redux Toolkit, Firebase, Cloudinary.*
+- **Lumina Optics** ([demo](https://camera-mosaleh.vercel.app)): store for cameras and lenses with filters, a rig configurator with live pricing and an aperture/ISO preview, JWT auth and an admin panel. *React, Express, MongoDB.*
 
 Larger production-style projects are kept private to protect client and commercial work. Live demos are linked above, and the details are in [portfolio-case-studies](https://github.com/OfficialMoSaleh/portfolio-case-studies). A code walkthrough is available on request.
 
