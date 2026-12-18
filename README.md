@@ -1,47 +1,35 @@
-<h1 align="left">Hi, I'm Muhammad Saleh</h1>
-<h3 align="left">I'm a passionate Frontend web developer. I have a solid experience in designing and building web apps. </h3>
+# Hi, I'm Muhammad Saleh 👋
 
-- All of my projects are available at [Github-Repositories](https://github.com/OfficialMoSaleh)
+**Full-Stack Developer** based in Cairo, Egypt. I build fast, responsive web apps with **React, Next.js and TypeScript**, backed by **Node.js** APIs and **PostgreSQL / MongoDB**, including Arabic (RTL) and English interfaces.
 
-- I regularly write articles on [linkedin](https://www.linkedin.com/in/muhammadmahfouz/)
+Open to full-time roles (remote, hybrid or on-site) and freelance projects.
 
-- Ask me about *"Everything related to front-end web development."*
+## What I've built
 
-- My [Portfolio](https://www.muhammadsaleh.site/)
+- **Ghadak Alkhair** ([alshabanah.sa](https://alshabanah.sa)): full-stack Arabic RTL platform for a Saudi family of about 2,000 members, with family-tree exploration, membership approvals, admin permissions and messaging. *Next.js, TypeScript, PostgreSQL.*
+- **Multy** ([demo](https://multy-erp.vercel.app)): business management and invoicing app with inventory, sequential invoices, PDF export and a bilingual RTL/LTR dashboard. *Next.js, TypeScript, MongoDB.*
+- **SATURN** ([demo](https://saturn-ecommerce.vercel.app)): e-commerce store with a seller panel, JWT auth, cart and server-side order calculations. *Next.js, React, MongoDB.*
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
+Some client projects are private, so their code isn't public. Live demos and details are on my portfolio.
 
- <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
- <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
- <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
- <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
- <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a>
- <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/next-js.svg" alt="nextjs" width="40" height="40"/> </a>
- <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a>
- <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> 
- <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a>
- <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> 
- <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a>
- <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
+## Tech stack
 
-</p>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
 
+## Get in touch
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
- 
-  <a href="https://www.hackerrank.com/mohamedsaleh23" target="blank"><img align="left" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/mohamedsaleh23" height="30" width="40" /></a>
-  
- <a href="https://www.leetcode.com/saleh23/" target="blank"><img align="left" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/saleh23/" height="30" width="40" /></a>
-
-<a href="https://codepen.io/mohamed-saleh-the-sans" target="blank"><img align="left" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="https://codepen.io/mohamed-saleh-the-sans" height="30" width="40" /></a>
-  
-<a href="https://X.com/OfficialMoSaleh" target="blank"><img align="left" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="elsaleh23" height="30" width="40" /></a>
-  
-<a href="https://www.linkedin.com/in/muhammadmahfouz/" target="blank"><img align="left" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/muhammadmahfouz/" height="30" width="40" /></a>
-  
-<a href="https://stackoverflow.com/users/16542184/moo-saleh" target="blank"><img align="left" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="https://stackoverflow.com/users/16542184/moo-saleh" height="30" width="40" /></a>
-
-
-</p>
+- Portfolio: [www.muhammadsaleh.site](https://www.muhammadsaleh.site)
+- LinkedIn: [muhammadmahfouz](https://www.linkedin.com/in/muhammadmahfouz/)
+- Email: mohamedsalehmahfouz@outlook.com
